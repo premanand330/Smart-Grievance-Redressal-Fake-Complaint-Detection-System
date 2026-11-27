@@ -1,0 +1,37 @@
+{
+  "name": "nagrik-setu",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "vite build",
+    "preview": "vite preview --host 0.0.0.0",
+    "test": "vitest run src"
+  },
+  "dependencies": {
+    "@hookform/resolvers": "^7.0.5",
+    "@tanstack/react-query": "^5.0.0",
+    "axios": "^1.7.1",
+    "clsx": "^2.1.1",
+    "leaflet": "^1.9.4",
+    "lucide-react": "^0.453.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "react-hook-form": "^7.16.0",
+    "react-leaflet": "^5.0.0",
+    "react-router-dom": "^7.0.0",
+    "recharts": "^2.13.0",
+    "sonner": "^1.7.1",
+    "zod": "^4.6.7",
+    "zustand": "^5.0.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.3",
+    "autoprefixer": "^10.4.20",
+    "postcss": "^8.4.49",
+    "tailwindcss": "^3.4.15",
+    "vite": "^5.4.10",
+    "vitest": "^2.1.9"
+  }
+}
